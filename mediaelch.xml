@@ -63,6 +63,6 @@
     </Volume>
   </Data>
   <WebUI>http://[IP]:[PORT:5800]/</WebUI>
-  <Icon>https://www.kvibes.de/img/mediaelch/icon.png</Icon>
+  <Icon>https://raw.githubusercontent.com/rantanlan/unraid-templates/master/images/mediaelch-icon.png</Icon>
   <ExtraParams></ExtraParams>
 </Containers>
